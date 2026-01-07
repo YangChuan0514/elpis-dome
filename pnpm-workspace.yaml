@@ -1,0 +1,5 @@
+overrides:
+  '@yangchuan0514/elpis': link:../../../../Library/pnpm/global/5/node_modules/@yangchuan0514/elpis
+  elpis: link:../../../../Library/pnpm/global/5/node_modules/@yangchuan0514/elpis
+  elpis-core: link:../../../../Library/pnpm/global/5/node_modules/elpis-core
+  elplis: link:../../../../Library/pnpm/global/5/node_modules/elplis
